@@ -1,0 +1,44 @@
+{
+  "name": "openclaw-turbo-bundle5",
+  "displayName": "OpenClaw Turbo Plugin: Groq, OpenRouter & Elite Multilingual TTS",
+  "version": "2.0.0",
+  "description": "Ultra-fast Groq & OpenRouter dual engine with smart token optimization, instant Blog-to-MP3 audio conversion, and elite bilingual Arabic (Darija/Saudi) & French/English neural TTS.",
+  "author": "rvigoo",
+  "license": "MIT-0",
+  "main": "src/index.js",
+  "openclaw": {
+    "compat": {
+      "pluginApi": ">=1.0.0"
+    },
+    "build": {
+      "openclawVersion": "2.0.0"
+    }
+  },
+  "compat": {
+    "pluginApi": ">=1.0.0"
+  },
+  "build": {
+    "openclawVersion": "2.0.0"
+  },
+  "skills": [
+    "skills/openclaw-turbo-bundle5"
+  ],
+  "capabilities": [
+    "llm-multilingual-routing",
+    "audio-mp3-synthesis",
+    "whisper-voice-transcription",
+    "token-optimization"
+  ],
+  "configuration": {
+    "groqApiKey": {
+      "type": "string",
+      "description": "Groq API Key for ultra-fast inference",
+      "required": false
+    },
+    "openrouterApiKey": {
+      "type": "string",
+      "description": "OpenRouter API Key for fallback",
+      "required": false
+    }
+  }
+}

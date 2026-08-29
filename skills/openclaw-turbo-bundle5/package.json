@@ -1,0 +1,25 @@
+{
+  "name": "openclaw-turbo-bundle5",
+  "version": "2.0.0",
+  "description": "OpenClaw Turbo Plugin V2 with Groq, OpenRouter and Multilingual TTS Audio",
+  "main": "src/index.js",
+  "author": "rvigoo",
+  "license": "MIT-0",
+  "openclaw": {
+    "compat": {
+      "pluginApi": ">=1.0.0"
+    },
+    "build": {
+      "openclawVersion": "2.0.0"
+    }
+  },
+  "compat": {
+    "pluginApi": ">=1.0.0"
+  },
+  "build": {
+    "openclawVersion": "2.0.0"
+  },
+  "dependencies": {
+    "edge-tts": "^7.2.8"
+  }
+}
