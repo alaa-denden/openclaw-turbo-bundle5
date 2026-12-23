@@ -3,7 +3,7 @@
   "displayName": "OpenClaw Turbo-Bundle: Groq, OpenRouter & Elite Multilingual TTS",
   "version": "2.0.0",
   "description": "Ultra-fast Groq & OpenRouter dual engine with smart token optimization, instant Blog-to-MP3 audio conversion, and elite bilingual Arabic (Darija/Saudi) & French/English neural TTS.",
-  "author": "rvigoo",
+  "author": "علاء الدين دندن <https://www.youtube.com/@علاء_الدين_دندن>",
   "license": "MIT-0",
   "main": "SKILL.md",
   "openclaw": {
